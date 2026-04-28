@@ -1,3 +1,16 @@
 {
-  "permissions": {}
+  "permissions": {},
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Read|Grep",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python ./.claude/hooks/read_hooks.py"
+          }
+        ]
+      }
+    ]
+  }
 }
