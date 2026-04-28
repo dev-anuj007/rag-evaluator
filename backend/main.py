@@ -7,6 +7,7 @@ from fastapi.responses import JSONResponse
 from loguru import logger
 from dotenv import load_dotenv
 load_dotenv()
+logger.info("All env variables are loaded")
 from backend.config import settings
 from backend.core.exceptions import (
     DocumentNotFoundError,
